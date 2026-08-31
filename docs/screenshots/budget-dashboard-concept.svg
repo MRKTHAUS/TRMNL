@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img" aria-labelledby="title desc">
+  <title id="title">TRMNL household budget dashboard concept</title>
+  <desc id="desc">Monochrome e-ink style household budget dashboard with monthly position, spending, recurring bills, savings goals and a twelve month trend.</desc>
+  <rect width="1400" height="820" fill="#f4f2ea"/>
+  <rect x="24" y="24" width="1352" height="772" rx="22" fill="#fffef9" stroke="#111" stroke-width="4"/>
+  <text x="64" y="84" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#111">HOUSEHOLD BUDGET</text>
+  <text x="64" y="116" font-family="Arial, sans-serif" font-size="16" fill="#444">TRMNL E-INK DASHBOARD · DESIGN CONCEPT</text>
+  <text x="1260" y="86" text-anchor="end" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111">MAY</text>
+
+  <g stroke="#111" stroke-width="2" fill="none">
+    <rect x="64" y="152" width="392" height="250" rx="12"/>
+    <rect x="480" y="152" width="392" height="250" rx="12"/>
+    <rect x="896" y="152" width="440" height="250" rx="12"/>
+    <rect x="64" y="426" width="808" height="320" rx="12"/>
+    <rect x="896" y="426" width="440" height="320" rx="12"/>
+  </g>
+
+  <text x="88" y="190" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111">MONTHLY POSITION</text>
+  <text x="88" y="252" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#111">$1,240</text>
+  <text x="88" y="280" font-family="Arial, sans-serif" font-size="15" fill="#444">remaining after committed spend</text>
+  <line x1="88" y1="316" x2="432" y2="316" stroke="#111" stroke-width="2"/>
+  <text x="88" y="348" font-family="Arial, sans-serif" font-size="14" fill="#111">Income</text>
+  <text x="432" y="348" text-anchor="end" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#111">$9,100</text>
+  <text x="88" y="376" font-family="Arial, sans-serif" font-size="14" fill="#111">Expenses</text>
+  <text x="432" y="376" text-anchor="end" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#111">$7,860</text>
+
+  <text x="504" y="190" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111">SPENDING SPLIT</text>
+  <circle cx="595" cy="286" r="66" fill="none" stroke="#111" stroke-width="22" stroke-dasharray="260 155" transform="rotate(-90 595 286)"/>
+  <circle cx="595" cy="286" r="38" fill="#fffef9" stroke="#111" stroke-width="2"/>
+  <text x="595" y="282" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111">$7.9k</text>
+  <text x="595" y="304" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#444">spent</text>
+  <rect x="696" y="230" width="14" height="14" fill="#111"/>
+  <text x="720" y="242" font-family="Arial, sans-serif" font-size="13" fill="#111">Ash · 54%</text>
+  <rect x="696" y="266" width="14" height="14" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text x="720" y="278" font-family="Arial, sans-serif" font-size="13" fill="#111">Natalie · 46%</text>
+  <text x="696" y="326" font-family="Arial, sans-serif" font-size="12" fill="#444">Combined view keeps shared</text>
+  <text x="696" y="346" font-family="Arial, sans-serif" font-size="12" fill="#444">and individual spend visible.</text>
+
+  <text x="920" y="190" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111">UPCOMING BILLS</text>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#111">
+    <text x="920" y="232">☐  Electricity</text><text x="1306" y="232" text-anchor="end" font-weight="700">$168 · 06 MAY</text>
+    <line x1="920" y1="250" x2="1306" y2="250" stroke="#bbb"/>
+    <text x="920" y="278">☐  Insurance</text><text x="1306" y="278" text-anchor="end" font-weight="700">$132 · 09 MAY</text>
+    <line x1="920" y1="296" x2="1306" y2="296" stroke="#bbb"/>
+    <text x="920" y="324">☑  Internet</text><text x="1306" y="324" text-anchor="end" font-weight="700">$89 · PAID</text>
+    <line x1="920" y1="342" x2="1306" y2="342" stroke="#bbb"/>
+    <text x="920" y="370">☐  Council rates</text><text x="1306" y="370" text-anchor="end" font-weight="700">$410 · 18 MAY</text>
+  </g>
+
+  <text x="88" y="466" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111">12-MONTH INCOME VS EXPENSES</text>
+  <line x1="112" y1="690" x2="836" y2="690" stroke="#111" stroke-width="2"/>
+  <line x1="112" y1="514" x2="112" y2="690" stroke="#111" stroke-width="2"/>
+  <polyline points="112,604 172,582 232,592 292,552 352,570 412,544 472,560 532,526 592,538 652,514 712,532 772,504 836,520" fill="none" stroke="#111" stroke-width="5"/>
+  <polyline points="112,650 172,632 232,642 292,620 352,614 412,626 472,596 532,608 592,586 652,602 712,574 772,590 836,566" fill="none" stroke="#777" stroke-width="4" stroke-dasharray="9 7"/>
+  <g font-family="Arial, sans-serif" font-size="11" fill="#444" text-anchor="middle">
+    <text x="112" y="714">J</text><text x="172" y="714">J</text><text x="232" y="714">A</text><text x="292" y="714">S</text><text x="352" y="714">O</text><text x="412" y="714">N</text><text x="472" y="714">D</text><text x="532" y="714">J</text><text x="592" y="714">F</text><text x="652" y="714">M</text><text x="712" y="714">A</text><text x="772" y="714">M</text>
+  </g>
+  <text x="704" y="492" font-family="Arial, sans-serif" font-size="12" fill="#111">— Income</text>
+  <text x="774" y="492" font-family="Arial, sans-serif" font-size="12" fill="#555">-- Expenses</text>
+
+  <text x="920" y="466" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111">SAVINGS GOALS</text>
+  <g font-family="Arial, sans-serif" fill="#111">
+    <text x="920" y="516" font-size="14" font-weight="700">Emergency fund</text><text x="1306" y="516" text-anchor="end" font-size="13">72%</text>
+    <rect x="920" y="532" width="386" height="18" fill="#fff" stroke="#111" stroke-width="2"/><rect x="920" y="532" width="278" height="18" fill="#111"/>
+    <text x="920" y="590" font-size="14" font-weight="700">Travel</text><text x="1306" y="590" text-anchor="end" font-size="13">44%</text>
+    <rect x="920" y="606" width="386" height="18" fill="#fff" stroke="#111" stroke-width="2"/><rect x="920" y="606" width="170" height="18" fill="#111"/>
+    <text x="920" y="664" font-size="14" font-weight="700">Home</text><text x="1306" y="664" text-anchor="end" font-size="13">29%</text>
+    <rect x="920" y="680" width="386" height="18" fill="#fff" stroke="#111" stroke-width="2"/><rect x="920" y="680" width="112" height="18" fill="#111"/>
+  </g>
+  <rect x="1180" y="724" width="126" height="28" rx="4" fill="#111"/>
+  <text x="1243" y="743" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#fff">BLOWOUT: OFF</text>
+</svg>
